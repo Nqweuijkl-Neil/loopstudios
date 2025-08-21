@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Loop Studios</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./dist/output.css" />
+    </head>
+    <body>
+        <!-- Hero Section -->
+        <section id="hero">
+            <!-- Hero Container -->
+            <div class="container max-w-6xl mx-auto px-6 py-12">
+                <!-- Navigation -->
+                <nav
+                    class="flex items-center justify-between font-bold text-white"
+                >
+                    <!-- Logo -->
+                    <img src="/images/logo.svg" alt="" srcset="" />
+
+                    <!-- Navigation Items -->
+                    <div class="hidden h-10 font-alata md:flex md:space-x-8">
+                        <!-- Nav 1 -->
+                        <div class="group">
+                            <a href="#">About</a>
+                            <div
+                                class="mx-2 group-hover:border-b group-hover:border-white"
+                            ></div>
+                        </div>
+                        <!-- Nav 2 -->
+                        <div class="group">
+                            <a href="#">Careers</a>
+                            <div
+                                class="mx-2 group-hover:border-b group-hover:border-white"
+                            ></div>
+                        </div>
+                        <!-- Nav 3 -->
+                        <div class="group">
+                            <a href="#">Events</a>
+                            <div
+                                class="mx-2 group-hover:border-b group-hover:border-white"
+                            ></div>
+                        </div>
+                        <!-- Nav 4 -->
+                        <div class="group">
+                            <a href="#">Products</a>
+                            <div
+                                class="mx-2 group-hover:border-b group-hover:border-white"
+                            ></div>
+                        </div>
+                        <!-- Nav 5 -->
+                        <div class="group">
+                            <a href="#">Support</a>
+                            <div
+                                class="mx-2 group-hover:border-b group-hover:border-white"
+                            ></div>
+                        </div>
+                    </div>
+                    <!-- TODO: Hamburger Menu -->
+                    <button
+                        id="menu-btn"
+                        class="hamburger md:hidden z-40 block cursor-pointer"
+                        type="button"
+                    >
+                        <span class="hamburger-top bg-white"></span
+                        ><span class="hamburger-middle bg-white"></span
+                        ><span class="hamburger-bottom bg-white"></span>
+                    </button>
+                </nav>
+
+                <!-- TODO: Mobile Menu -->
+                <div
+                    id="menu"
+                    class="absolute top-0 bottom-0 left-0 hidden flex-col self-end w-full min-h-screen py-1 pt-40 pl-12 space-y-3 text-lg text-white font-light uppercase bg-black/80"
+                >
+                    <a href="#" class="hover:text-pink-500">About</a>
+                    <a href="#" class="hover:text-pink-500">Careers</a>
+                    <a href="#" class="hover:text-pink-500">Events</a>
+                    <a href="#" class="hover:text-pink-500">Products</a>
+                    <a href="#" class="hover:text-pink-500">Support</a>
+                </div>
+                <h1
+                    class="max-w-lg my-32 p-4 font-sans text-4xl text-white uppercase border-2 md:p-10 md:text-6xl font-light"
+                >
+                    Impressive Experiences that deliver
+                </h1>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="feaures">
+            <!-- Feature Container -->
+            <div
+                class="relative flex flex-col max-w-6xl mx-auto my-32 px-6 md:px-0 text-gray-900 md:flex-row"
+            >
+                <img src="/images/desktop/image-interactive.jpg" alt="" />
+
+                <div
+                    class="bg-white md:absolute right-0 top-48 md:py-20 md:pl-20 text-center md:text-left"
+                >
+                    <h2
+                        class="max-w-lg mx-auto text-4xl mt-10 md:mt-0 md:text-5xl uppercase font-light mb-6"
+                    >
+                        The leader in interactive VR
+                    </h2>
+                    <p class="max-w-md mx-auto md:mx-0 leading-6 font-light">
+                        Founded in 2011, Loopstudios has been producing
+                        world-class virtual reality projects for some of the
+                        best companies around the globe. Our award-winning
+                        creations have transformed businesses through digital
+                        experiences that bind to their brand.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creations Section -->
+        <section id="creations">
+            <!-- Creations Container -->
+            <div class="max-w-6xl mx-auto my-32 px-6 md:px-0 text-gray-900">
+                <div
+                    class="flex justify-center md:justify-between mb-20 mt-10 md:mt-0"
+                >
+                    <h2
+                        class="text-4xl md:text-5xl uppercase font-light md:text-left"
+                    >
+                        Our Creations
+                    </h2>
+
+                    <button class="hidden md:block btn">See All</button>
+                </div>
+
+                <!-- Items Container -->
+                <div
+                    class="grid grid-cols-1 md:grid-cols-4 gap-y-6 md:gap-y-10 md:gap-x-8 uppercase text-white"
+                >
+                    <!-- Item 1 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-deep-earth.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-deep-earth.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>Deep Earth</h5>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-night-arcade.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-night-arcade.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>Night Arcade</h5>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-soccer-team.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-soccer-team.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>Soccer Team VR</h5>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-grid.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-grid.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>The Grid</h5>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-from-above.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-from-above.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>From up above VR</h5>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-pocket-borealis.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-pocket-borealis.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>Pocket Borealis</h5>
+                    </div>
+                    <!-- Item 7 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-curiosity.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-curiosity.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>The Curiosity</h5>
+                    </div>
+                    <!-- Item 8 -->
+                    <div class="group item-container">
+                        <!-- Desktop Image -->
+                        <img
+                            class="hidden w-full md:block group-hover:scale-110 duration-200"
+                            src="/images/desktop/image-fisheye.jpg"
+                            alt=""
+                        />
+
+                        <!-- Mobile Image -->
+                        <img
+                            class="md:hidden w-full group-hover:to-white"
+                            src="/images/mobile/image-fisheye.jpg"
+                            alt=""
+                        />
+
+                        <div class="item-gradient"></div>
+
+                        <h5>Make it fisheye</h5>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mt-10 md:hidden">
+                    <button class="md:hidden btn w-full">See All</button>
+                </div>
+            </div>
+            <!-- Items Container -->
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black">
+            <div class="max-w-6xl max-mx-auto py-10 text-white font-sans">
+                <div
+                    class="flex flex-col items-center mb-8 space-y-6 md:flex-row md:space-y-0 md:justify-between md:items-start"
+                >
+                    <!-- Menu and Logo Container -->
+                    <div
+                        class="flex flex-col space-y-8 items-center md:items-start md:space-y-4 md:ml-3"
+                    >
+                        <img class="w-44" src="/images/logo.svg" alt="" />
+
+                        <!-- Menu Container -->
+                        <div
+                            class="flex flex-col items-center space-y-4 md:flex-row md:space-x-6 md:space-y-0 tracking-tight"
+                        >
+                            <!-- Menu Item 1 -->
+                            <div class="group h-10">
+                                <a href="#">About</a>
+                                <div
+                                    class="mx-2 group-hover:border-b group-hover:border-white"
+                                ></div>
+                            </div>
+                            <!-- Menu Item 2 -->
+                            <div class="group h-10">
+                                <a href="#">Careers</a>
+                                <div
+                                    class="mx-2 group-hover:border-b group-hover:border-white"
+                                ></div>
+                            </div>
+                            <!-- Menu Item 3 -->
+                            <div class="group h-10">
+                                <a href="#">Events</a>
+                                <div
+                                    class="mx-2 group-hover:border-b group-hover:border-white"
+                                ></div>
+                            </div>
+                            <!-- Menu Item 4 -->
+                            <div class="group h-10">
+                                <a href="#">Products</a>
+                                <div
+                                    class="mx-2 group-hover:border-b group-hover:border-white"
+                                ></div>
+                            </div>
+                            <!-- Menu Item 5 -->
+                            <div class="group h-10">
+                                <a href="#">Support</a>
+                                <div
+                                    class="mx-2 group-hover:border-b group-hover:border-white"
+                                ></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links and rights reserved -->
+                    <div
+                        class="flex flex-col md:items-start space-y-4 justify-betwee"
+                    >
+                        <div
+                            class="flex space-x-4 justify-center md:justify-end"
+                        >
+                            <div class="h-8 group">
+                                <a href="#">
+                                    <img
+                                        class="h-6"
+                                        src="/images/icon-facebook.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                            <div class="h-8 group">
+                                <a href="#">
+                                    <img
+                                        class="h-6"
+                                        src="/images/icon-twitter.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                            <div class="h-8 group">
+                                <a href="#">
+                                    <img
+                                        class="h-6"
+                                        src="/images/icon-pinterest.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                            <div class="h-8 group">
+                                <a href="#">
+                                    <img
+                                        class="h-6"
+                                        src="/images/icon-instagram.svg"
+                                        alt=""
+                                    />
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="h-10 text-gray-500 tracking-tight">
+                            &copy; 2022 Loopstudios. All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="/src/script.js"></script>
+    </body>
+</html>

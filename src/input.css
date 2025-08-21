@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+    /* Breakpoint */
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 976px;
+    --breakpoint-xl: 1440px;
+
+    /* Letter Spacing */
+    --tracking-widest: 0.3em;
+
+    /* Font Family */
+    --font-sans: "Josefin Sans", sans-serif;
+    --font-alata: "Alata", sans-serif;
+}
+
+#hero {
+    background-image: url("../images/desktop/image-hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+@media (max-width: 576px) {
+    #hero {
+        background-image: url("../images/mobile/image-hero.jpg");
+        background-position: center;
+    }
+}
+
+.btn {
+    @apply cursor-pointer px-10 py-1 border-2 border-black hover:bg-black hover:text-white tracking-widest uppercase font-bold font-alata;
+}
+
+.item-container {
+    @apply relative overflow-hidden;
+}
+
+.item-gradient {
+    @apply absolute left-0 right-0 bottom-0 top-0 bg-linear-to-b from-transparent to-gray-900 group-hover:from-gray-50 group-hover:to-white group-hover:opacity-70;
+}
+
+@layer base {
+    h5 {
+        @apply absolute bottom-4 w-52 md:bottom-8 px-6 md:px-10 text-2xl font-light text-white duration-200 group-hover:text-black group-hover:scale-110;
+    }
+}
+
+.hamburger {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    transition: all 0.25s;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+    position: absolute;
+    width: 24px;
+    height: 2px;
+    top: 0;
+    left: 0;
+    transform: rotate(0deg);
+    transition: all 0.5s;
+}
+
+.hamburger-middle {
+    transform: translateY(7px);
+}
+.hamburger-bottom {
+    transform: translateY(14px);
+}
+
+.open {
+    transform: rotate(90deg);
+}
+
+.open .hamburger-top {
+    transform: rotate(45deg) translateY(6px) translateX(6px);
+}
+
+.open .hamburger-middle {
+    display: none;
+}
+
+.open .hamburger-bottom {
+    transform: rotate(-45deg) translateY(6px) translateX(-6px);
+}
